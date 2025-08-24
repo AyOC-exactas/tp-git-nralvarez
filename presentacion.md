@@ -1,6 +1,8 @@
 # Presentación
-Hola! Mi nombre es [COMPLETAR].
 
-En mi tiempo libre me gusta...
+Hola! Mi nombre es Nicolas Alvarez.
 
-Mi instrucción favorita del manual de intel es...
+En mi tiempo libre me gusta caminar.
+
+Mi instrucción favorita del manual de intel es mov
+
